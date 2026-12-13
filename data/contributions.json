@@ -1,48 +1,13 @@
 {
-  "fetched_at": "2026-12-12T22:05:30.736291Z",
+  "fetched_at": "2026-12-13T21:27:25.693285Z",
   "stats": {
-    "total_contributions": 579,
+    "total_contributions": 577,
     "max_single_day": 103,
     "longest_streak_days": 7,
-    "days_with_activity": 89,
-    "total_days": 371
+    "days_with_activity": 88,
+    "total_days": 365
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1860,6 +1825,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
